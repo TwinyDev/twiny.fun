@@ -1,0 +1,1 @@
+(function(){"use strict";const t=document.getElementById("lost-pal");if(!t||!window.Pals)return;const o=Pals.render(t,JSON.parse(t.dataset.look),{mood:"wow"});let e=-3;setInterval(()=>{e=-e,Pals.look(o,e,0)},1600),t.addEventListener("click",()=>Pals.set(o,{mood:"happy",motion:"hop"}))})();
